@@ -1,0 +1,17 @@
+== Suppressed Messages ==
+
+# Add warning and/or information messages here after you've confirmed that they aren't really a problem
+# (And include comments like this justifying why)
+# See https://github.com/FHIR/sample-ig/blob/master/input/ignoreWarnings.txt for examples
+
+# Okay to use with R5
+MSG_DEPRECATED
+MSG_EXPERIMENTAL
+SD_ED_EXPERIMENTAL_BINDING
+
+# Okay with R4
+MSG_DRAFT
+MSG_DEPENDS_ON_DEPRECATED
+
+# problem with the publisher, the right thing happens
+No definition could be found for URL value 'Binary/ex-b-binary'
