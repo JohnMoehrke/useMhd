@@ -7,4 +7,4 @@
 
 This is a test implementation guide for MHD. 
 
-First use is to be sure that MHD R5 can be used.
+First use is to be sure that MHD R5 can be used...
