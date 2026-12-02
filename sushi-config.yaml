@@ -41,7 +41,7 @@ dependencies:
 #  hl7.fhir.us.core: 6.0.x
 #  hl7.fhir.us.core: 7.0.0
 #   ihe.iti.mhd: 4.2.x 
-   ihe.iti.mhd: 5.0.0-comment
+   ihe.iti.mhd: 5.0.0
   
 
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
